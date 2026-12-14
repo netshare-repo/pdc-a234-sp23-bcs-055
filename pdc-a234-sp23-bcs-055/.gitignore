@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.pem
+*.key
+/log.txt
+*.raw
+/gpu/naive
+/gpu/optimized
+/gpu/async

@@ -1,0 +1,10 @@
+mode,workers,elapsed_seconds,total_lines,throughput_lines_per_second
+data_parallel,1,2.978329,500000,167879.36
+data_parallel,2,1.611918,500000,310189.55
+data_parallel,4,1.737358,500000,287793.25
+data_parallel,8,2.408439,500000,207603.38
+threaded,1,1.806634,500000,276757.83
+threaded,2,2.188998,500000,228415.0
+threaded,4,2.391311,500000,209090.35
+threaded,8,1.952327,500000,256104.61
+pipeline,3,3.238534,500000,154390.84

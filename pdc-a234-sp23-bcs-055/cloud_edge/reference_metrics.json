@@ -1,0 +1,15 @@
+{
+  "location": "container_reference",
+  "workers": 2,
+  "elapsed_seconds": 0.387511,
+  "total_lines": 500000,
+  "status_counts": {
+    "200": 409950,
+    "500": 10088,
+    "301": 15051,
+    "404": 49912,
+    "302": 10050,
+    "503": 4949
+  },
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+}

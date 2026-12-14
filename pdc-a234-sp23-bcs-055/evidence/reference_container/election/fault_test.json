@@ -1,0 +1,13 @@
+{
+  "initial_leader": 4,
+  "killed_node": 4,
+  "new_leader": 3,
+  "survivor_states": [
+    3,
+    3,
+    3,
+    3
+  ],
+  "failover_seconds": 4.066,
+  "passed": true
+}

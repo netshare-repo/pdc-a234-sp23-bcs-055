@@ -1,0 +1,1 @@
+The PDF is the previously prepared eight-page report. Cloud/edge and distributed Spark timing examples in it are illustrative, not verified measurements. Add the GitHub link to your final portal copy if desired.
